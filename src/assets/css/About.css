@@ -1,0 +1,14 @@
+.about {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #2e8b57;
+  border-radius: 10px;
+}
+
+.about h2 {
+  color: #4682b4;
+}
+
+.about p {
+  font-style: italic;
+}
